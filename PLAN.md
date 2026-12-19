@@ -2,7 +2,7 @@
 **From Telegram Publication to Reviewable Work Route and Human-Gated Dispatch**
 
 > **Authoritative Specification & Execution Blueprint**  
-> *Target Location:* `B:\workgit\routereply`  
+> *Repository:* `routereply`  
 > *Derived from:* "From Telegram Post to Reviewable Work Route—and a Reply That Still Needs a Human" (Andrew Celcumplit / Andrei Alfarank)  
 > *Language & Conventions:* English code, docstrings, schema, and API contracts.
 
@@ -330,7 +330,7 @@ Telegram operates aggressive spam heuristics on direct messages sent to non-mutu
 
 ```
 Phase 1: Project Scaffold, SQLite Schema & Fixture Dataset
-  ├── Setup Node.js TypeScript project in B:\workgit\routereply
+  ├── Setup Node.js TypeScript project at the repository root
   ├── Drizzle ORM configuration + SQLite Better3 DB with migrations
   └── Seed synthetic fixture dataset (channels, raw publications, CV profiles)
 
